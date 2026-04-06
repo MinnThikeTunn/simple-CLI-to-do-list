@@ -1,6 +1,6 @@
 import gleeunit
 import gleeunit/should
-import task.{Pending, InProgress, Blocked, Completed}
+import task.{Blocked, Completed, InProgress, Pending}
 
 pub fn main() -> Nil {
   gleeunit.main()
